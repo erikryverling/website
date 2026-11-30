@@ -1,12 +1,10 @@
 # Personal website (erik-r-yverling)
 
-React site built with Create React App, deployed to Firebase Hosting under the project `website-41939` (live at <https://website-41939.web.app>).
+Create React App site deployed to Firebase Hosting (`website-41939`, live at <https://website-41939.web.app>).
 
 ## Workflow
 
-- Edit directly in the main checkout; this repo skips the global worktree rule.
-- Run the fish scripts in `bin/` rather than raw npm/yarn commands:
-  - `bin/build-and-run` — starts the CRA dev server
-  - `bin/build-and-deploy` — production build followed by `firebase deploy`
-- There is no test suite and no lockfile; `npm run build` (run as part of `build-and-deploy`) is the only verification.
-- Deploys go live immediately — confirm with user before running `bin/build-and-deploy`.
+- Edit directly in the main checkout; skip the global worktree rule.
+- Use `yarn`: `yarn build` is the only verification check (no test files exist, and `yarn.lock` is gitignored).
+- Use `bin/build-and-run` for the dev server and `bin/build-and-deploy` to build and deploy.
+- Confirm with the user before running `bin/build-and-deploy` — deploys go live immediately.
