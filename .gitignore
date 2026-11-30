@@ -22,3 +22,7 @@ database.rules.json
 # IDEA project files
 *.iml
 *idea
+
+# Agents
+opencode.jsonc
+
